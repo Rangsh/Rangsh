@@ -28,7 +28,7 @@
 
 ### Open Source
 * [KouriChat](https://github.com/KouriChat/KouriChat) 一款基于 `LLM` 构建的更逼真的情感陪伴 `Agent`*(Committer)*
-* [AI-Meeting](https://github.com/lishuangqiang/AI-Meeting) `Spring Boot 3` + `Spring AI` 的 AI 智能体应用，集成 AI 对话、智能体会话、AI 模拟面试、实时语音转写与长文本语音合成，采用 `SSE`/`WebSocket` 实现流式交互*(Committer)*
+* [AI-Meeting](https://github.com/lishuangqiang/AI-Meeting) `Spring Boot 3` + `Spring AI` 的 AI 智能体应用，集成 AI 对话、智能体会话、AI 模拟面试、实时语音转写与长文本语音合成，采用 `SSE`/`WebSocket` 实现流式交互(Committer)
 * [ThriveX](https://github.com/LiuYuYang01/ThriveX-Server) 一个年轻、高颜值、全开源、永不收费的现代化博客管理系统，采用 `NextJS` + `Spring Boot`*(Committer)*
  
 
