@@ -32,13 +32,12 @@
 * **社区荣誉** - 腾讯云开发者社区「创作之星」 · 华为云「云享专家」
 ---
 
-### Open Source Contributions
-* [opensre](https://github.com/Tracer-Cloud/opensre) 构建你自己的 AI SRE 智能体，AI 时代的开源工具包(Contributor)
+### Open Source
+* [opensre](https://github.com/Tracer-Cloud/opensre) Build your own AI SRE agents. The open source toolkit for the AI era(Contributor)
 * [KouriChat](https://github.com/KouriChat/KouriChat) 一款基于 `LLM` 构建的更逼真的情感陪伴 `Agent`(Contributor)
 * [AI-Meeting](https://github.com/lishuangqiang/AI-Meeting) `Spring Boot 3` + `Spring AI` 的 AI 智能体应用，集成 AI 对话、智能体会话、AI 模拟面试、实时语音转写与长文本语音合成，采用 `SSE`/`WebSocket` 实现流式交互(Contributor)
-* [Lithe-IDEA](https://github.com/1lck/Lithe-IDEA) 一款面向 AI 时代的轻量级跨平台 IDE，提供按需使用的工具和服务(Contributor)
+* [Lithe-IDEA](https://github.com/1lck/Lithe-IDEA) A lightweight, cross-platform IDE for the AI era, with on-demand tools and services(Contributor)
 * [ThriveX](https://github.com/LiuYuYang01/ThriveX-Server) 一个年轻、高颜值、全开源、永不收费的现代化博客管理系统，采用 `NextJS` + `Spring Boot`(Contributor)
-
 
 <div align="center">
 <img align="center" src="https://skillicons.dev/icons?i=py,pytorch,java,spring,vue,js,ts,c,cpp,linux,azure&theme=light"/>
