@@ -32,7 +32,7 @@
 * **社区荣誉** - 腾讯云开发者社区「创作之星」 · 华为云「云享专家」
 ---
 
-### Open Source
+### Open Source Contributions
 * [opensre](https://github.com/Tracer-Cloud/opensre) 构建你自己的 AI SRE 智能体，AI 时代的开源工具包(Contributor)
 * [KouriChat](https://github.com/KouriChat/KouriChat) 一款基于 `LLM` 构建的更逼真的情感陪伴 `Agent`(Contributor)
 * [AI-Meeting](https://github.com/lishuangqiang/AI-Meeting) `Spring Boot 3` + `Spring AI` 的 AI 智能体应用，集成 AI 对话、智能体会话、AI 模拟面试、实时语音转写与长文本语音合成，采用 `SSE`/`WebSocket` 实现流式交互(Contributor)
