@@ -33,6 +33,7 @@
 ---
 
 ### Open Source
+* [opensre](https://github.com/Tracer-Cloud/opensre) 构建你自己的 AI SRE 智能体，AI 时代的开源工具包(Contributor)
 * [KouriChat](https://github.com/KouriChat/KouriChat) 一款基于 `LLM` 构建的更逼真的情感陪伴 `Agent`(Contributor)
 * [AI-Meeting](https://github.com/lishuangqiang/AI-Meeting) `Spring Boot 3` + `Spring AI` 的 AI 智能体应用，集成 AI 对话、智能体会话、AI 模拟面试、实时语音转写与长文本语音合成，采用 `SSE`/`WebSocket` 实现流式交互(Contributor)
 * [Lithe-IDEA](https://github.com/1lck/Lithe-IDEA) 一款面向 AI 时代的轻量级跨平台 IDE，提供按需使用的工具和服务(Contributor)
