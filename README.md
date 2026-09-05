@@ -34,7 +34,7 @@
 
 ### Open Source
 * [opensre](https://github.com/Tracer-Cloud/opensre) Build your own AI SRE agents. The open source toolkit for the AI era(Contributor)
-* [SeaTunnel](https://github.com/apache/seatunnel) SeaTunnel is a multimodal, high-performance, distributed, massive data integration tool.(Contributor)
+* [seatunnel](https://github.com/apache/seatunnel) SeaTunnel is a multimodal, high-performance, distributed, massive data integration tool.(Contributor)
 * [KouriChat](https://github.com/KouriChat/KouriChat) 一款基于 `LLM` 构建的更逼真的情感陪伴 `Agent`(Contributor)
 * [AI-Meeting](https://github.com/lishuangqiang/AI-Meeting) `Spring Boot 3` + `Spring AI` 的 AI 智能体应用，集成 AI 对话、智能体会话、AI 模拟面试、实时语音转写与长文本语音合成，采用 `SSE`/`WebSocket` 实现流式交互(Contributor)
 * [Lithe-IDEA](https://github.com/1lck/Lithe-IDEA) A lightweight, cross-platform IDE for the AI era, with on-demand tools and services(Contributor)
