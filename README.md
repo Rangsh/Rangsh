@@ -35,6 +35,7 @@
 ### Open Source
 * [opensre](https://github.com/Tracer-Cloud/opensre) Build your own AI SRE agents. The open source toolkit for the AI era(Contributor)
 * [seatunnel](https://github.com/apache/seatunnel) SeaTunnel is a multimodal, high-performance, distributed, massive data integration tool(Contributor)
+* [hertzbeat](https://github.com/apache/hertzbeat) An AI-powered next-generation open source real-time observability system(Contributor)
 * [maka](https://github.com/apache/maka) Apache Maka (Incubating) is a high-performance agent workspace that keeps a complete record of everything it did(Contributor)
 * [Lithe-IDEA](https://github.com/1lck/Lithe-IDEA) A lightweight, cross-platform IDE for the AI era, with on-demand tools and services(Contributor)
 * [KouriChat](https://github.com/KouriChat/KouriChat) 一款基于 `LLM` 构建的更逼真的情感陪伴 `Agent`(Contributor)
